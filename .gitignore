@@ -1,0 +1,7 @@
+# WorkBuddy 项目记忆（含本地对话/记忆，不公开）
+.workbuddy/
+
+# 操作系统 / 编辑器产生的垃圾文件
+Thumbs.db
+.DS_Store
+*.tmp
